@@ -19,10 +19,9 @@ Un sito di comparazione tra assett e strumenti per non perdere tempo
 Blog avanzato
 
 ## Forum
-Botleheads
+[Bogleheads forum](https://www.bogleheads.org/forum/index.php) 
 
-finanzaonline
-
+[Finanza Online](https://www.finanzaonline.com/forum/index.php)
 Reddit/Italiapersonalfinance
 
 ## Video
